@@ -24,7 +24,7 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/victordeanai/five-layer-inverted-pyramid-demo">
-        <img src="./assets/card-ep01.png" alt="Ep. 1 — Stop AI Bad Code: Five-layer inverted pyramid in code" width="100%" />
+        <img src="./assets/card-ep01.png" alt="How to Stop AI from Writing Bad Code — Five-layer inverted pyramid in code" width="100%" />
       </a>
       <p align="center">
         <a href="https://youtu.be/qTUoITy2SR0">How to Stop AI from Writing Bad Code (10:49) ↗</a>
@@ -57,7 +57,7 @@
 
 <br />
 
-### Run Ep. 1 locally
+### Run the 5-Layer Demo locally
 
 ```bash
 git clone https://github.com/victordeanai/five-layer-inverted-pyramid-demo.git
